@@ -58,7 +58,7 @@ jobs:
           cp /tmp/index.html pages/index.html
 
           REPOSITORY_NAME="${GITHUB_REPOSITORY#*/}"
-          sed -i "s|=\"/assets/|=\"/${REPOSITORY_NAME}/assets/|g" pages/index.html
+          sed -i "s|/assets/|/${REPOSITORY_NAME}/assets/|g" pages/index.html
           touch pages/.nojekyll
 
       - name: Upload Pages artifact
